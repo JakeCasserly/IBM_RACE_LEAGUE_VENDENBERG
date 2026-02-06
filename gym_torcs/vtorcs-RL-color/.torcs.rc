@@ -1,0 +1,2 @@
+TORCS_BASE = /mnt/c/Users/jakec/OneDrive/Documents/College/SwEng26_Group23_IBM/gym_torcs/vtorcs-RL-color
+MAKE_DEFAULT = /mnt/c/Users/jakec/OneDrive/Documents/College/SwEng26_Group23_IBM/gym_torcs/vtorcs-RL-color/Make-default.mk
